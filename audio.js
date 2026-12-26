@@ -1,5 +1,5 @@
 /**
- * Procedural Web Audio synthesizer for Alpine Drift.
+ * Procedural Web Audio synthesizer for Pow Day.
  * Generates crisp arcade sound effects without external audio assets.
  */
 class SkiAudio {

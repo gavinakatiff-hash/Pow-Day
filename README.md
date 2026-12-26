@@ -1,4 +1,4 @@
-# Alpine Drift
+# Pow Day
 
 A side-scrolling downhill ski arcade game built with HTML5 Canvas and procedural Web Audio. Carve down endless rolling slopes, launch off jump kickers, chain mid-air tricks for combo multipliers, and collect golden coin arcs.
 

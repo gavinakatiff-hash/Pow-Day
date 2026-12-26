@@ -43,7 +43,7 @@
 
   const audio = new window.SkiAudio();
 
-  const STORAGE_KEY = "alpine_drift_high_score_v1";
+  const STORAGE_KEY = "pow_day_high_score_v1";
 
   // Trick catalog — each button performs a distinct animated trick
   const TRICKS = {
